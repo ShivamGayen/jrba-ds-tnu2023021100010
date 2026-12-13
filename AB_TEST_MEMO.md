@@ -1,7 +1,7 @@
 # Decision Memo: One-Page Checkout A/B Test
 
 **To:** Mr. Senthil Kumar, Owner, Nesavu Handlooms  
-**From:** Trainee Data Scientist  
+**From:** Shivam Gayen, Trainee Data Scientist  
 **Subject:** August 2025 One-Page Checkout Experiment Results & Rollout Plan  
 
 ## 1. Question
